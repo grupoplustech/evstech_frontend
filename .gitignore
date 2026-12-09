@@ -17,3 +17,8 @@ pnpm-debug.log*
 
 # macOS
 .DS_Store
+
+# Infisical Zero .env Policy
+.env
+.env.*
+!.env.example
